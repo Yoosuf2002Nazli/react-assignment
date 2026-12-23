@@ -1,19 +1,13 @@
-import ListGroup from './Components/ListGroup';
+import React from 'react';
+import Hi from './Components/Hi';
 
-const App = () => {
-  const cities = ['Colombo', 'Kandy', 'Galle'];
-
-  const handleItemClick = (city: string) => {
-    console.log(`Selected city: ${city}`);
-  };
-
+const App: React.FC = () => {
   return (
     <div className="container mt-4">
-      <ListGroup
-        items={cities}
-        heading="Cities in Sri Lanka"
-        onItemClick={handleItemClick}
-      />
+      <Hi>
+        <h3>Welcome to the React Tutorial</h3>
+        <p>This is a reusable component with custom HTML content passed as children!</p>
+      </Hi>
     </div>
   );
 };
